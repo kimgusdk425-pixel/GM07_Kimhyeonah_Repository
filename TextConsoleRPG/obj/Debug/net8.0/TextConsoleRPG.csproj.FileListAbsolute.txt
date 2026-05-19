@@ -1,0 +1,4 @@
+C:\Users\user\source\repos\TextConsoleRPG\TextConsoleRPG\obj\Debug\net8.0\TextConsoleRPG.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\user\source\repos\TextConsoleRPG\TextConsoleRPG\obj\Debug\net8.0\TextConsoleRPG.AssemblyInfoInputs.cache
+C:\Users\user\source\repos\TextConsoleRPG\TextConsoleRPG\obj\Debug\net8.0\TextConsoleRPG.AssemblyInfo.cs
+C:\Users\user\source\repos\TextConsoleRPG\TextConsoleRPG\obj\Debug\net8.0\TextConsoleRPG.csproj.CoreCompileInputs.cache
